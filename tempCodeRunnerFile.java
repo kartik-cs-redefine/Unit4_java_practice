@@ -1,0 +1,11 @@
+Map<Integer,String> m = new HashMap<>();
+        // m.put(1,"Kartik");
+        // m.put(2,"Krish");
+        // System.out.println(m);
+        // m.put(3,"Tanmay");
+        // m.put(4,"Kshitij");
+        // System.out.println(m.containsKey(3));
+        // m.remove(3);
+        // System.out.println(m.containsKey(3));
+        // m.put(2,"Krishna");
+        // System.out.println(m);
